@@ -1,5 +1,5 @@
 {
-  "current_streak": 144,
+  "current_streak": 1,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -157,15 +157,16 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "Multi-Factor Authentication (MFA)",
-    "category": "01-Security-Tips",
-    "content": "Enable MFA on all critical accounts. Use an authenticator app or hardware key instead of SMS.\n\n**Why MFA Matters:**\n- Adds an extra layer of security\n- Prevents 99.9% of automated attacks\n- Even if pa",
-    "date": "2026-11-30"
+    "title": "Broken Authentication",
+    "category": "02-Vulnerabilities",
+    "content": "Flaws in authentication allowing attackers to compromise credentials.\n\n**Common Issues:**\n- Weak password policies\n- No rate limiting\n- Session fixation\n- Exposed session IDs\n\n**Prevention:**\n- Implem",
+    "date": "2026-12-02"
   },
   "longest_streak": 144,
-  "total_contributions": 157
+  "total_contributions": 158
 }
