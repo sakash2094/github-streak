@@ -1,5 +1,5 @@
 {
-  "current_streak": 4,
+  "current_streak": 5,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -161,15 +161,16 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "Multi-Factor Authentication (MFA)",
-    "category": "01-Security-Tips",
-    "content": "Enable MFA on all critical accounts. Use an authenticator app or hardware key instead of SMS.\n\n**Why MFA Matters:**\n- Adds an extra layer of security\n- Prevents 99.9% of automated attacks\n- Even if pa",
-    "date": "2026-12-05"
+    "title": "[LIVE] Istio: Workload identity impersonation via a mis-encoded SAN",
+    "category": "02-Vulnerabilities",
+    "content": "**Severity:** HIGH\n\n**Description:** ### Summary\n\nA URI SAN is a context-specific, primitive GeneralName with tag number 6 (identifier octet `0x86`). `ExtractIDsFromSAN` ([san.go](https://github.com/i",
+    "date": "2026-12-06"
   },
   "longest_streak": 144,
-  "total_contributions": 161
+  "total_contributions": 162
 }
