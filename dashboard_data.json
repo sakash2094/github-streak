@@ -1,5 +1,5 @@
 {
-  "current_streak": 5,
+  "current_streak": 6,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -162,15 +162,16 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "[LIVE] Istio: Workload identity impersonation via a mis-encoded SAN",
+    "title": "Broken Authentication",
     "category": "02-Vulnerabilities",
-    "content": "**Severity:** HIGH\n\n**Description:** ### Summary\n\nA URI SAN is a context-specific, primitive GeneralName with tag number 6 (identifier octet `0x86`). `ExtractIDsFromSAN` ([san.go](https://github.com/i",
-    "date": "2026-12-06"
+    "content": "Flaws in authentication allowing attackers to compromise credentials.\n\n**Common Issues:**\n- Weak password policies\n- No rate limiting\n- Session fixation\n- Exposed session IDs\n\n**Prevention:**\n- Implem",
+    "date": "2026-12-07"
   },
   "longest_streak": 144,
-  "total_contributions": 162
+  "total_contributions": 163
 }
