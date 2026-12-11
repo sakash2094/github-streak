@@ -1,5 +1,5 @@
 {
-  "current_streak": 1,
+  "current_streak": 2,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -165,15 +165,16 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "Burp Suite",
-    "category": "03-Tools",
-    "content": "Integrated platform for web application security testing.\n\n**Key Features:**\n- Intercepting proxy\n- Vulnerability scanner\n- Repeater for manual testing\n- Intruder for automated attacks\n\n**Getting Star",
-    "date": "2026-12-10"
+    "title": "Cross-Site Scripting (XSS)",
+    "category": "02-Vulnerabilities",
+    "content": "Happens when untrusted data is included in web pages without proper escaping.\n\n**Types:**\n1. Reflected XSS - Malicious script reflected in error messages\n2. Stored XSS - Script stored in database\n3. D",
+    "date": "2026-12-11"
   },
   "longest_streak": 144,
-  "total_contributions": 165
+  "total_contributions": 166
 }
