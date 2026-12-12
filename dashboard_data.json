@@ -1,5 +1,5 @@
 {
-  "current_streak": 2,
+  "current_streak": 3,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -166,15 +166,16 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "Cross-Site Scripting (XSS)",
+    "title": "[LIVE] convex: DNS rebinding can execute code on a developer\u2019s comp",
     "category": "02-Vulnerabilities",
-    "content": "Happens when untrusted data is included in web pages without proper escaping.\n\n**Types:**\n1. Reflected XSS - Malicious script reflected in error messages\n2. Stored XSS - Script stored in database\n3. D",
-    "date": "2026-12-11"
+    "content": "**Severity:** HIGH\n\n**Description:** ## Summary\n**Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**\n\nIn `convex` 1.41.0 to 1.47.0, the local dashboard that `npx convex dev` serve",
+    "date": "2026-12-12"
   },
   "longest_streak": 144,
-  "total_contributions": 166
+  "total_contributions": 167
 }
