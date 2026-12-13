@@ -1,5 +1,5 @@
 {
-  "current_streak": 3,
+  "current_streak": 4,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -167,15 +167,16 @@
     "2026-12-08",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "[LIVE] convex: DNS rebinding can execute code on a developer\u2019s comp",
-    "category": "02-Vulnerabilities",
-    "content": "**Severity:** HIGH\n\n**Description:** ## Summary\n**Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**\n\nIn `convex` 1.41.0 to 1.47.0, the local dashboard that `npx convex dev` serve",
-    "date": "2026-12-12"
+    "title": "Password Hygiene Best Practices",
+    "category": "01-Security-Tips",
+    "content": "Never reuse passwords across different sites. Use a password manager like Bitwarden or 1Password to generate and store complex, unique passwords for every account.\n\n**Best Practices:**\n- Use at least ",
+    "date": "2026-12-13"
   },
   "longest_streak": 144,
-  "total_contributions": 167
+  "total_contributions": 168
 }
