@@ -1,5 +1,5 @@
 {
-  "current_streak": 5,
+  "current_streak": 6,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -169,15 +169,16 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "Burp Suite",
-    "category": "03-Tools",
-    "content": "Integrated platform for web application security testing.\n\n**Key Features:**\n- Intercepting proxy\n- Vulnerability scanner\n- Repeater for manual testing\n- Intruder for automated attacks\n\n**Getting Star",
-    "date": "2026-12-14"
+    "title": "SQL Injection (SQLi)",
+    "category": "02-Vulnerabilities",
+    "content": "Occurs when untrusted user input is concatenated into database queries.\n\n**Impact:**\n- Data theft\n- Data modification\n- Authentication bypass\n- Remote code execution\n\n**Prevention:**\n- Use parameteriz",
+    "date": "2026-12-15"
   },
   "longest_streak": 144,
-  "total_contributions": 169
+  "total_contributions": 170
 }
