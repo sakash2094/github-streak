@@ -1,5 +1,5 @@
 {
-  "current_streak": 6,
+  "current_streak": 7,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -170,15 +170,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "SQL Injection (SQLi)",
+    "title": "[LIVE] node-semver has Regular Expression Denial of Service (ReDoS)",
     "category": "02-Vulnerabilities",
-    "content": "Occurs when untrusted user input is concatenated into database queries.\n\n**Impact:**\n- Data theft\n- Data modification\n- Authentication bypass\n- Remote code execution\n\n**Prevention:**\n- Use parameteriz",
-    "date": "2026-12-15"
+    "content": "**Severity:** MEDIUM\n\n**Description:** ### Summary\n\nParsing a crafted version range containing a long sequence of `v` or `=` characters can cause excessive CPU use in `semver`. Processing time grows q",
+    "date": "2026-12-16"
   },
   "longest_streak": 144,
-  "total_contributions": 170
+  "total_contributions": 171
 }
