@@ -1,5 +1,5 @@
 {
-  "current_streak": 7,
+  "current_streak": 8,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -171,15 +171,16 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "Nmap (Network Mapper)",
-    "category": "03-Tools",
-    "content": "Industry-standard network discovery and security auditing tool.\n\n**Essential Commands:**\n```bash\n# Basic scan\nnmap 192.168.1.1\n\n# Service version detection\nnmap -sV 192.168.1.1\n\n# Aggressive scan\nnmap",
-    "date": "2026-12-16"
+    "title": "[LIVE] vllm explicit truncation-side handling can cause excessive t",
+    "category": "02-Vulnerabilities",
+    "content": "**Severity:** MEDIUM\n\n**Description:** ## Summary\n\nAn explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.\n\n## Details\n\nThe frontend ",
+    "date": "2026-12-17"
   },
   "longest_streak": 144,
-  "total_contributions": 171
+  "total_contributions": 172
 }
