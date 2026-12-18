@@ -1,5 +1,5 @@
 {
-  "current_streak": 8,
+  "current_streak": 9,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -172,15 +172,16 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "[LIVE] vllm explicit truncation-side handling can cause excessive t",
-    "category": "02-Vulnerabilities",
-    "content": "**Severity:** MEDIUM\n\n**Description:** ## Summary\n\nAn explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.\n\n## Details\n\nThe frontend ",
-    "date": "2026-12-17"
+    "title": "Phishing Attack Recognition",
+    "category": "01-Security-Tips",
+    "content": "Always verify sender email addresses and hover over links before clicking.\n\n**Red Flags:**\n- Urgent language (Account Suspended, Immediate Action Required)\n- Spelling and grammar errors\n- Mismatched U",
+    "date": "2026-12-18"
   },
   "longest_streak": 144,
-  "total_contributions": 172
+  "total_contributions": 173
 }
