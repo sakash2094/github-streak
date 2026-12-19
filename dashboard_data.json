@@ -1,5 +1,5 @@
 {
-  "current_streak": 9,
+  "current_streak": 10,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -173,15 +173,16 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "Phishing Attack Recognition",
-    "category": "01-Security-Tips",
-    "content": "Always verify sender email addresses and hover over links before clicking.\n\n**Red Flags:**\n- Urgent language (Account Suspended, Immediate Action Required)\n- Spelling and grammar errors\n- Mismatched U",
-    "date": "2026-12-18"
+    "title": "[LIVE] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Throug",
+    "category": "02-Vulnerabilities",
+    "content": "**Severity:** LOW\n\n**Description:** Cross-site scripting in Vaadin Icon. <vaadin-icon src> fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attribute",
+    "date": "2026-12-19"
   },
   "longest_streak": 144,
-  "total_contributions": 173
+  "total_contributions": 174
 }
