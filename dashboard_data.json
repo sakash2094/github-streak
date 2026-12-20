@@ -1,5 +1,5 @@
 {
-  "current_streak": 10,
+  "current_streak": 11,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -174,15 +174,16 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "[LIVE] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Throug",
+    "title": "Cross-Site Scripting (XSS)",
     "category": "02-Vulnerabilities",
-    "content": "**Severity:** LOW\n\n**Description:** Cross-site scripting in Vaadin Icon. <vaadin-icon src> fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attribute",
-    "date": "2026-12-19"
+    "content": "Happens when untrusted data is included in web pages without proper escaping.\n\n**Types:**\n1. Reflected XSS - Malicious script reflected in error messages\n2. Stored XSS - Script stored in database\n3. D",
+    "date": "2026-12-20"
   },
   "longest_streak": 144,
-  "total_contributions": 174
+  "total_contributions": 175
 }
