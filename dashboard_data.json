@@ -1,5 +1,5 @@
 {
-  "current_streak": 11,
+  "current_streak": 12,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -175,15 +175,16 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "Cross-Site Scripting (XSS)",
-    "category": "02-Vulnerabilities",
-    "content": "Happens when untrusted data is included in web pages without proper escaping.\n\n**Types:**\n1. Reflected XSS - Malicious script reflected in error messages\n2. Stored XSS - Script stored in database\n3. D",
-    "date": "2026-12-20"
+    "title": "Multi-Factor Authentication (MFA)",
+    "category": "01-Security-Tips",
+    "content": "Enable MFA on all critical accounts. Use an authenticator app or hardware key instead of SMS.\n\n**Why MFA Matters:**\n- Adds an extra layer of security\n- Prevents 99.9% of automated attacks\n- Even if pa",
+    "date": "2026-12-21"
   },
   "longest_streak": 144,
-  "total_contributions": 175
+  "total_contributions": 176
 }
