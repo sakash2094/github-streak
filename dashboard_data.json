@@ -1,5 +1,5 @@
 {
-  "current_streak": 13,
+  "current_streak": 14,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -177,15 +177,16 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
     "title": "Nmap (Network Mapper)",
     "category": "03-Tools",
     "content": "Industry-standard network discovery and security auditing tool.\n\n**Essential Commands:**\n```bash\n# Basic scan\nnmap 192.168.1.1\n\n# Service version detection\nnmap -sV 192.168.1.1\n\n# Aggressive scan\nnmap",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "longest_streak": 144,
-  "total_contributions": 177
+  "total_contributions": 178
 }
