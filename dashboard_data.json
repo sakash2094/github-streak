@@ -1,5 +1,5 @@
 {
-  "current_streak": 17,
+  "current_streak": 18,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -181,15 +181,16 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "SQL Injection (SQLi)",
-    "category": "02-Vulnerabilities",
-    "content": "Occurs when untrusted user input is concatenated into database queries.\n\n**Impact:**\n- Data theft\n- Data modification\n- Authentication bypass\n- Remote code execution\n\n**Prevention:**\n- Use parameteriz",
-    "date": "2026-12-26"
+    "title": "Phishing Attack Recognition",
+    "category": "01-Security-Tips",
+    "content": "Always verify sender email addresses and hover over links before clicking.\n\n**Red Flags:**\n- Urgent language (Account Suspended, Immediate Action Required)\n- Spelling and grammar errors\n- Mismatched U",
+    "date": "2026-12-27"
   },
   "longest_streak": 144,
-  "total_contributions": 181
+  "total_contributions": 182
 }
