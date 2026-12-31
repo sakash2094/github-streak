@@ -1,5 +1,5 @@
 {
-  "current_streak": 21,
+  "current_streak": 22,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -185,15 +185,16 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "Multi-Factor Authentication (MFA)",
-    "category": "01-Security-Tips",
-    "content": "Enable MFA on all critical accounts. Use an authenticator app or hardware key instead of SMS.\n\n**Why MFA Matters:**\n- Adds an extra layer of security\n- Prevents 99.9% of automated attacks\n- Even if pa",
-    "date": "2026-12-30"
+    "title": "[LIVE] Glob: Bypass of childrenIgnored() in GlobWalker.#step() and ",
+    "category": "02-Vulnerabilities",
+    "content": "**Severity:** LOW\n\n**Description:** ### Summary\n\n`GlobWalker.#step()` only calls `#childrenIgnored(target)` on the step's input directory and never checks `childrenIgnored()` on intermediate literal p",
+    "date": "2026-12-31"
   },
   "longest_streak": 144,
-  "total_contributions": 185
+  "total_contributions": 186
 }
