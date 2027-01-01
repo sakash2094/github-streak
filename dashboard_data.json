@@ -1,5 +1,5 @@
 {
-  "current_streak": 22,
+  "current_streak": 23,
   "dates": [
     "2026-06-26",
     "2026-06-27",
@@ -186,15 +186,16 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "last_updated": "2026-06-27T11:53:30.119662",
   "latest_content": {
-    "title": "[LIVE] Glob: Bypass of childrenIgnored() in GlobWalker.#step() and ",
-    "category": "02-Vulnerabilities",
-    "content": "**Severity:** LOW\n\n**Description:** ### Summary\n\n`GlobWalker.#step()` only calls `#childrenIgnored(target)` on the step's input directory and never checks `childrenIgnored()` on intermediate literal p",
-    "date": "2026-12-31"
+    "title": "Password Hygiene Best Practices",
+    "category": "01-Security-Tips",
+    "content": "Never reuse passwords across different sites. Use a password manager like Bitwarden or 1Password to generate and store complex, unique passwords for every account.\n\n**Best Practices:**\n- Use at least ",
+    "date": "2027-01-01"
   },
   "longest_streak": 144,
-  "total_contributions": 186
+  "total_contributions": 187
 }
